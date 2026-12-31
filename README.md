@@ -5,6 +5,11 @@ Ask questions in plain English; it answers only from NorthLoop's own documents,
 cites its sources, says "I don't know" when the docs don't cover it, and refuses
 prompt-injection attempts. Follow-up questions work - it rewrites them against
 the chat history before retrieving.
+## Live demo
+
+- Chat: https://north-loop-ktskq9rbe-am-e6be.vercel.app
+- API: https://rag-project-aca3163b.fastapicloud.dev
+- API docs: https://rag-project-aca3163b.fastapicloud.dev/docs
 
 ## What it does
 
@@ -72,8 +77,8 @@ python -m RAG.ingestion
 cd frontend && npm install && npm run dev
 ```
 
-Open http://127.0.0.1:5173 for the chat UI. API docs at
-http://127.0.0.1:8000/docs.
+Try it live at https://north-loop-ktskq9rbe-am-e6be.vercel.app. API docs at
+https://rag-project-aca3163b.fastapicloud.dev/docs.
 
 Environment variables (`.env`, never committed):
 

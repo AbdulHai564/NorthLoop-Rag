@@ -11,7 +11,6 @@ from ragas.metrics.collections import (
     Faithfulness,
 )
 
-# ---------- CHANGE THIS PART FOR EACH PROJECT ----------
 
 from config import *
 from evaluation.evals import test_cases
@@ -19,7 +18,7 @@ from RAG.retrieval import hyrbid_search, reranking, retrieval
 
 JUDGE_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
 JUDGE_API_KEY = GEMINI_API_KEY
-JUDGE_MODEL = "gemini-3.5-flash-lite" # lite judge, 500/day free quota
+JUDGE_MODEL = "gemini-3.5-flash-lite"
 
 EMBEDDING_BASE_URL = "https://api.jina.ai/v1"
 EMBEDDING_API_KEY = JINA_API_KEY
@@ -43,10 +42,9 @@ def get_rag_output(question):
     return answer, contexts
 
 
-# ---------- THE REST STAYS THE SAME ----------
 
-CASE_LIMIT = 30  # raise to 30 once it works
-PAUSE_SECONDS = 20  # helps with free-tier rate limits
+CASE_LIMIT = 30
+PAUSE_SECONDS = 20
 OUTPUT_FILE = "ragas_results.csv"
 
 COLUMNS = [
@@ -191,7 +189,7 @@ async def main():
         row.update(scores)
         rows.append(row)
 
-        save_results(rows)  # saved after every case
+        save_results(rows)
         await asyncio.sleep(PAUSE_SECONDS)
 
     print("Cases in results:", len(rows), "of", len(selected_cases))
