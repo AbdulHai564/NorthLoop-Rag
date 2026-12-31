@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import './App.css'
 
-const API_URL = 'http://127.0.0.1:8000/chat'
+const API_URL = import.meta.env.VITE_API_URL || 'https://rag-project-aca3163b.fastapicloud.dev/chat'
 
 const SUGGESTED = [
   'What is the refund policy?',
