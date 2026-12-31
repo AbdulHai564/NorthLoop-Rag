@@ -1,0 +1,341 @@
+{
+  "company": "Northloop",
+  "description": "Fictional SaaS project-management tool. Single source of truth facts apply to every file.",
+  "files": [
+    {
+      "path": "md/billing-faq.md",
+      "format": "md",
+      "topic": "billing",
+      "source_type": "text",
+      "word_count": 193,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/refund-policy.md",
+      "format": "md",
+      "topic": "refund policy",
+      "source_type": "text",
+      "word_count": 194,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/security-overview.md",
+      "format": "md",
+      "topic": "security",
+      "source_type": "text",
+      "word_count": 166,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/integrations.md",
+      "format": "md",
+      "topic": "integrations",
+      "source_type": "text",
+      "word_count": 164,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "txt/free-trial.txt",
+      "format": "txt",
+      "topic": "free trial",
+      "source_type": "text",
+      "word_count": 191,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "txt/uptime-sla.txt",
+      "format": "txt",
+      "topic": "uptime SLA",
+      "source_type": "text",
+      "word_count": 172,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "csv/plan-comparison.csv",
+      "format": "csv",
+      "topic": "plan comparison",
+      "source_type": "text",
+      "word_count": 10,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "html/support-hours.html",
+      "format": "html",
+      "topic": "support hours",
+      "source_type": "text",
+      "word_count": 98,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "docx/password-reset.docx",
+      "format": "docx",
+      "topic": "password reset",
+      "source_type": "text",
+      "word_count": 202,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "docx/team-roles.docx",
+      "format": "docx",
+      "topic": "team roles",
+      "source_type": "text",
+      "word_count": 187,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "pdf/pricing.pdf",
+      "format": "pdf",
+      "topic": "pricing",
+      "source_type": "text",
+      "word_count": 169,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "pdf/api-rate-limits.pdf",
+      "format": "pdf",
+      "topic": "API rate limits",
+      "source_type": "text",
+      "word_count": 170,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "pdf/data-retention.pdf",
+      "format": "pdf",
+      "topic": "data retention",
+      "source_type": "text",
+      "word_count": 162,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "scanned/invoice-example.pdf",
+      "format": "pdf",
+      "topic": "invoice example",
+      "source_type": "scanned-image",
+      "word_count": 41,
+      "note": "Image-only PDF: text extraction WITHOUT OCR returns nothing. OCR is required (e.g. Kreuzberg with OCR / Tesseract).",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "scanned/account-deletion-form.pdf",
+      "format": "pdf",
+      "topic": "account deletion",
+      "source_type": "scanned-image",
+      "word_count": 62,
+      "note": "Image-only PDF: text extraction WITHOUT OCR returns nothing. OCR is required (e.g. Kreuzberg with OCR / Tesseract).",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/cancellation-policy.md",
+      "format": "md",
+      "topic": "cancellation policy",
+      "source_type": "text",
+      "word_count": 289,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/data-export.md",
+      "format": "md",
+      "topic": "data export",
+      "source_type": "text",
+      "word_count": 286,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/two-factor-auth.md",
+      "format": "md",
+      "topic": "two-factor authentication",
+      "source_type": "text",
+      "word_count": 328,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "txt/mobile-app.txt",
+      "format": "txt",
+      "topic": "mobile app",
+      "source_type": "text",
+      "word_count": 304,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "txt/browser-support.txt",
+      "format": "txt",
+      "topic": "browser support",
+      "source_type": "text",
+      "word_count": 257,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "txt/free-trial-limits.txt",
+      "format": "txt",
+      "topic": "free trial limits",
+      "source_type": "text",
+      "word_count": 294,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "html/api-status.html",
+      "format": "html",
+      "topic": "API status",
+      "source_type": "text",
+      "word_count": 111,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "html/refund-request.html",
+      "format": "html",
+      "topic": "refund request",
+      "source_type": "text",
+      "word_count": 170,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "pdf/api-authentication.pdf",
+      "format": "pdf",
+      "topic": "API authentication",
+      "source_type": "text",
+      "word_count": 313,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "pdf/upgrade-downgrade.pdf",
+      "format": "pdf",
+      "topic": "upgrade / downgrade",
+      "source_type": "text",
+      "word_count": 326,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "pdf/integrations-slack.pdf",
+      "format": "pdf",
+      "topic": "Slack integration",
+      "source_type": "text",
+      "word_count": 300,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "docx/account-deletion.docx",
+      "format": "docx",
+      "topic": "account deletion",
+      "source_type": "text",
+      "word_count": 288,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "docx/duplicate-charges.docx",
+      "format": "docx",
+      "topic": "duplicate charges",
+      "source_type": "text",
+      "word_count": 316,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "docx/invoices-and-receipts.docx",
+      "format": "docx",
+      "topic": "invoices and receipts",
+      "source_type": "text",
+      "word_count": 307,
+      "note": "",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "scanned/support-ticket-form.pdf",
+      "format": "pdf",
+      "topic": "support ticket form",
+      "source_type": "scanned-image",
+      "word_count": 55,
+      "note": "Image-only PDF: text extraction WITHOUT OCR returns nothing. OCR is required (e.g. Kreuzberg with OCR / Tesseract).",
+      "date": "2026-12-26",
+      "status": "current"
+    },
+    {
+      "path": "md/pricing-2024-OUTDATED.md",
+      "format": "md",
+      "topic": "pricing (2024, outdated)",
+      "source_type": "text",
+      "word_count": 221,
+      "note": "OUTDATED \u2014 superseded by pdf/pricing.pdf (2026). Do not use for current pricing.",
+      "date": "2024-06-01",
+      "status": "outdated",
+      "superseded_by": "pdf/pricing.pdf"
+    },
+    {
+      "path": "md/refund-policy-2024-OUTDATED.md",
+      "format": "md",
+      "topic": "refund policy (2024, outdated)",
+      "source_type": "text",
+      "word_count": 213,
+      "note": "OUTDATED \u2014 superseded by md/refund-policy.md (2026, 14 days). Do not use.",
+      "date": "2024-06-01",
+      "status": "outdated",
+      "superseded_by": "md/refund-policy.md"
+    },
+    {
+      "path": "md/security-overview-duplicate.md",
+      "format": "md",
+      "topic": "security (duplicate, older copy)",
+      "source_type": "text",
+      "word_count": 224,
+      "note": "DUPLICATE \u2014 older copy of md/security-overview.md; says AES-128, correct value is AES-256. Prefer security-overview.md.",
+      "date": "2025-03-01",
+      "status": "duplicate",
+      "superseded_by": "md/security-overview.md"
+    }
+  ],
+  "total_files": 33,
+  "total_words": 6783
+}

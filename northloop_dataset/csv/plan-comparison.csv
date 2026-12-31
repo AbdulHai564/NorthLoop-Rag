@@ -1,0 +1,4 @@
+plan,price_per_month_usd,seats_in_free_trial,api_rate_limit_per_min,uptime_sla,support_response
+Starter,29,5,100,None,2 business days
+Growth,79,5,500,None,1 business day
+Scale,199,5,2000,99.9%,1 business day

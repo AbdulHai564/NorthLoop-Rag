@@ -1,0 +1,13 @@
+Northloop Uptime SLA
+
+Northloop offers an uptime SLA of 99.9% on the Scale plan only.
+
+There is no SLA on the Starter plan or the Growth plan. Starter costs $29 per month and Growth costs $79 per month. Scale costs $199 per month.
+
+The 99.9% SLA means Northloop aims to be available 99.9% of the time in a month. If Northloop is down for longer than the SLA allows, Scale customers can ask for a service credit.
+
+To ask for a service credit, email support@northloop.example with the dates and times of the outage. Support replies within 1 business day on Growth and Scale.
+
+Northloop publishes its current status on the status page, and past incidents are listed there too.
+
+The SLA is about uptime only. It does not cover planned maintenance, which is announced in advance, or problems caused by your own internet connection. If you are on Starter at $29 per month or Growth at $79 per month, there is no SLA, but you can still email support@northloop.example about any outage.

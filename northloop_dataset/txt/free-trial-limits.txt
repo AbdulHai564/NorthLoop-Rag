@@ -1,0 +1,11 @@
+Northloop Free Trial Limits
+
+The Northloop free trial lasts 14 days. You do not need a card to start it. The trial gives you a real workspace with real projects, so you can test Northloop with your own work before you pay.
+
+The trial has limits. You can add up to 5 seats, which means 5 people in total, including you. You can create up to 100 tasks. The trial does not include API access, so you cannot use API keys or the Northloop API during the trial. You also cannot export more than 50 rows at a time. If your export has more than 50 rows, only the first 50 are included, and the rest are left out.
+
+The trial does not include EU data residency, which is available on Scale only. It also does not include the 99.9 percent uptime SLA, which is on Scale only. There is no SLA on Starter or Growth either, so the trial matches the lower plans here. Support during the trial replies within 2 days, the same as Starter.
+
+When the trial ends, your data is kept. If you upgrade to a paid plan, you keep your workspace, your projects, your tasks, and your comments, and the trial limits are lifted straight away. Upgrades take effect immediately. If you do not upgrade, your workspace becomes read-only and you cannot add new tasks, but your data is not deleted. Deleted workspaces are kept for 30 days and then permanently deleted, and you can export your data in CSV or JSON before deletion. Attachments over 100 MB are not included in an export.
+
+If you upgrade within 14 days of being charged, the normal refund policy applies: a full refund is available within 14 days of the charge.

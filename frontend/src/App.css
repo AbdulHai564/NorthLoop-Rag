@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+.app { max-width: 760px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; padding: 0 16px 16px; }
+.header { padding: 28px 4px 12px; }
+.header h1 { margin: 0 0 6px; font-size: 26px; font-weight: 650; letter-spacing: -0.02em; }
+.header p { margin: 0; color: #9aa3ad; font-size: 14px; }
+.chat { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 12px 0; overflow-y: auto; }
+.empty { color: #9aa3ad; text-align: center; padding: 40px 0 8px; font-size: 15px; }
+.msg { display: flex; }
+.msg.user { justify-content: flex-end; }
+.msg.assistant { justify-content: flex-start; }
+.bubble { max-width: 85%; padding: 12px 14px; border-radius: 14px; line-height: 1.55; font-size: 15px; }
+.msg.user .bubble { background: #2f6fed; color: #fff; border-bottom-right-radius: 4px; }
+.msg.assistant .bubble { background: #1c1f26; border: 1px solid #2a2e37; border-bottom-left-radius: 4px; }
+.bubble p { margin: 0; white-space: pre-wrap; }
+.thinking { color: #9aa3ad; }
+.sources { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.source { font-size: 12px; color: #8fb3ff; background: #232a3a; border: 1px solid #2e3a52; padding: 3px 8px; border-radius: 999px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0 12px; }
+.chip { background: #1c1f26; color: #cfd4da; border: 1px solid #2a2e37; border-radius: 999px; padding: 7px 12px; font-size: 13px; cursor: pointer; }
+.chip:hover { border-color: #2f6fed; color: #fff; }
+.chip:disabled { opacity: 0.5; cursor: default; }
+.composer { display: flex; gap: 8px; }
+.composer input { flex: 1; background: #1c1f26; border: 1px solid #2a2e37; color: #e6e8eb; border-radius: 12px; padding: 12px 14px; font-size: 15px; outline: none; }
+.composer input:focus { border-color: #2f6fed; }
+.composer button { background: #2f6fed; color: #fff; border: none; border-radius: 12px; padding: 0 20px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.composer button:disabled { opacity: 0.5; cursor: default; }

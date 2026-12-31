@@ -1,0 +1,11 @@
+Northloop Browser Support
+
+Northloop works in Chrome, Edge, Firefox, and Safari. Only the latest two versions of each browser are supported. Older versions may load the app, but they are not tested, and some features may not work. If something looks broken, update your browser to the latest version first, then try again.
+
+Internet Explorer is not supported at all. Neither are very old versions of Chrome, Edge, Firefox, or Safari. The app needs a modern browser because it uses features that older browsers do not have. If your work computer only has an old browser, ask your IT team to update it or install Chrome or Edge.
+
+The mobile app is separate from the browser. It needs iOS 16 or newer, or Android 12 or newer. The browser rules do not apply to the mobile app, and the mobile app rules do not apply to the browser.
+
+If Northloop loads slowly in your browser, try clearing your browser cache and disabling browser extensions one at a time. Some extensions block the app from loading. Private or incognito mode can also help you check whether an extension is the problem. If the app still does not load, contact support at support@northloop.example and tell support which browser and version you are using. Support replies within 1 business day on Growth and Scale plans, and within 2 days on Starter.
+
+Your password reset link expires in 1 hour, and two-factor authentication uses an authenticator app only, with no SMS option. Those rules are the same in every supported browser.

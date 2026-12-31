@@ -1,0 +1,11 @@
+Northloop Mobile App
+
+Northloop has a mobile app for iOS and Android. It needs iOS 16 or newer, or Android 12 or newer. Older versions of iOS and Android are not supported, and the app will not install on them. If your phone is on an older version, update your phone first, then install the app from the App Store or Google Play.
+
+The mobile app lets you see your tasks, your projects, and your notifications. You can read comments, check due dates, and see who is assigned to what. You can also create a task and leave a comment from your phone. The app is made for checking work on the go, not for doing heavy admin work. Billing, team roles, API keys, and workspace deletion are only available on the web app. Only the Owner can delete a workspace or change billing, and that is done on the web.
+
+The app works offline in read-only mode. If you lose your connection, you can still read your tasks and comments that were already loaded. You cannot create or edit anything while offline. When your connection comes back, the app syncs and you can edit again. Anything you tried to change offline is not saved, so make the change again once you are online.
+
+Notifications on the mobile app follow the same rules as the web app. You get a notification when a task is assigned to you or when someone mentions you. You can turn notifications off in the app settings.
+
+If the app crashes or will not log in, check that you are on iOS 16 or Android 12 or newer, then reinstall the app. If it still does not work, contact support at support@northloop.example. Support replies within 1 business day on Growth and Scale plans, and within 2 days on Starter.
