@@ -5,6 +5,8 @@ Ask questions in plain English; it answers only from NorthLoop's own documents,
 cites its sources, says "I don't know" when the docs don't cover it, and refuses
 prompt-injection attempts. Follow-up questions work - it rewrites them against
 the chat history before retrieving.
+
+The frontend was entirely made by AI.
 ## Live demo
 
 - Chat: https://north-loop-ktskq9rbe-am-e6be.vercel.app
